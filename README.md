@@ -1,2 +1,3 @@
-* .class
+#NTUB
+
 Hello, world
